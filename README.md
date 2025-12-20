@@ -43,13 +43,4 @@ The script will output the best SMA length based on the highest training forward
 
 It will also generate plots showing the stock's closing price and the best SMA.
 
-## Customization
-
-You can customize the following parameters:
-
-- Stock symbol
-- Date range for analysis
-- Number of forward days for return calculation
-- SMA range for backtesting
-- Train-test split ratio
 

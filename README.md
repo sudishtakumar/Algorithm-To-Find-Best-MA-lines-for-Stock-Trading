@@ -53,9 +53,3 @@ You can customize the following parameters:
 - SMA range for backtesting
 - Train-test split ratio
 
-## Disclaimer
-
-This tool is for educational and research purposes only. It is not financial advice, and should not be used as the sole basis for making investment decisions. Always consult with a qualified financial advisor and do your own research before making any investment.
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
